@@ -1,5 +1,4 @@
 fastapi
 uvicorn
-google-generativeai
 python-multipart
-gTTS
+openai==1.30.1
